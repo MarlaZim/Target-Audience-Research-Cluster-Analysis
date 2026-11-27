@@ -55,9 +55,10 @@ werden kritisch reflektiert.
 - Consumer Insights
 - Data Visualization
 
-## Forschungsplakat
+## Projektdokumentation
 
 [Zum vollständigen Forschungsplakat (PDF)](Poster_TargetAudience.pdf)
+[Statistische Analyse & Dokumentation (HTML)](Finales-Skript.html)
 
 ## Projektkontext
 
